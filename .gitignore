@@ -1,0 +1,40 @@
+# Exécutables et compilation
+bin/
+*.o
+*.out
+*.exe
+
+# Données brutes (ne pas versionner)
+data/output/
+data/raw/
+
+# Résultats temporaires (ne pas versionner)
+results/temp/
+results/benchmark_*.txt
+results/*.tmp
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Dossiers temporaires
+temp/
+tmp/
+
+# Ne PAS ignorer ces dossiers/fichiers importants :
+# !results/figures/
+# !results/benchmark_summary.csv
